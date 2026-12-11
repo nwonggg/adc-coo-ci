@@ -34,13 +34,13 @@ You need your own Confluence access to open the lot release pages; the tool itse
 
 Reads one or more packing slip PDFs and pulls out only the top-level kit lines (the bold rows) as Marks and Numbers, along with the Ship To address. Each part number is listed once, even if it appears several times on a slip or across several slips, and descriptions are shortened to the text before the first ";". Enter the **Total Box Count** once and it fills the box count on every row. Phone and email lines are dropped from the address automatically. The Date field defaults to today.
 
-Export fills in the real master COO Word template, so the Affidavit of Origin and signature blocks are preserved exactly. Long addresses are set in a smaller font so they fit the fixed-size boxes on the form. The file is named `COO_<order number>.docx`.
+Export fills in the real COO Word template (December 2026 version), so the Affidavit of Origin and Chamber Certification blocks are preserved exactly. Weight has separate Gross and Net columns. If there are more than 20 parts, rows are added to the table. The file is named `COO_<order number>.docx`.
 
-**Still manual:** The Undersigned, Shipped on S/S, Total Box Count, and Weight. The S/S (carrier) value is not written into the Word file yet, so fill it in on the exported document for now.
+**Still manual:** The Undersigned, Shipped on S/S, Total Box Count, and Gross/Net weight. All of them are written into the exported COO. The affidavit's signing date is left blank to fill in when signing.
 
 ## Known limitations and work in progress
 
-- **S/S carrier dropdown (COO):** will become a dropdown with FedEx, UPS, DHL and an Other option for freight forwarders, and the chosen value will be written into the exported document.
+- **S/S carrier dropdown (COO):** will become a dropdown with FedEx, UPS, DHL and an Other option for freight forwarders.
 - **Mfg/Exp dates (ADC):** currently one Look up and paste per lot. A fully automatic lookup would need a small server-side proxy with a Confluence API token.
 - **CI Generator:** Commercial Invoice tool, planned as the third section on the page.
 - **PDF format sensitivity:** parsing relies on the current layout of the pick list and packing slip PDFs. If a document template changes, rows may stop being detected. The tool will show a warning, and rows can still be added by hand.
