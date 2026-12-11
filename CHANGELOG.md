@@ -1,5 +1,16 @@
 # Changelog
 
+## v0.6.0 (Beta)
+
+### COO Generator
+- Switched to the new Certificate of Origin template (Dec 2026).
+- **Shipped on S/S** is now written into the exported COO.
+- Weight is split into **Gross (kg)** and **Net (kg)** columns, matching the new template.
+- Consignee: company name goes on the "Consigned to" line, the full address on the line below.
+- More than 20 parts adds rows to the goods table instead of dropping them.
+- The affidavit's "Dated at ... on" date is left for signing.
+- Fixed: the Marks and Numbers section no longer sits inside the Declaration Details panel.
+
 ## v0.5.0 (Beta)
 
 ### ADC Generator
@@ -64,6 +75,6 @@
 - All processing happens in the browser.
 
 ## Planned
-- COO: S/S carrier dropdown (FedEx, UPS, DHL, Other) written into the exported document.
+- COO: S/S carrier dropdown (FedEx, UPS, DHL, Other).
 - ADC: fully automatic Mfg/Exp lookup via a Confluence API proxy.
 - CI Generator.
