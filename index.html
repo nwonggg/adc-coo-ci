@@ -1621,6 +1621,9 @@ function cooBuildDocument(xmlString, d){
   if(pSS) cooFillAfterLabel(pSS, 'shipped on S/S', d.vessel ? ' ' + d.vessel : '   ');
   const pDate = findP('SHIPMENT DATE');
   if(pDate) cooFillAfterLabel(pDate, 'SHIPMENT DATE:', d.date);
+  // Affidavit signing date uses the same date as the shipment date
+  const pDated = findP('Dated at South San Francisco');
+  if(pDated) cooFillAfterLabel(pDated, 'CA on:', d.date);
 
   // Consigned to: company on the label line, full address on the line below
   const pCons = findP('CONSIGNED TO');
