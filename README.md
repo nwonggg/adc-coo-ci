@@ -32,11 +32,11 @@ You need your own Confluence access to open the lot release pages; the tool itse
 
 ### COO Generator
 
-Reads one or more packing slip PDFs and pulls out only the top-level kit lines (the bold rows) as Marks and Numbers, along with the Ship To address. Each part number is listed once, even if it appears several times on a slip or across several slips, and descriptions are shortened to the text before the first ";". Enter the **Total Box Count** once and it fills the box count on every row. Phone and email lines are dropped from the address automatically. The Date field defaults to today.
+Reads one or more packing slip PDFs and pulls out only the top-level kit lines (the bold rows) as Marks and Numbers, along with the Ship To address. Each part number is listed once, even if it appears several times on a slip or across several slips, and descriptions are shortened to the text before the first ";". Enter the **Total Box Count** once and it fills the box count on every row. Phone and email lines are dropped from the address automatically. The Shipment Date defaults to today and is also used for the affidavit's "Dated at ... on" date.
 
 Export fills in the real COO Word template (December 2026 version), so the Affidavit of Origin and Chamber Certification blocks are preserved exactly. Weight has separate Gross and Net columns. If there are more than 20 parts, rows are added to the table. The file is named `COO_<order number>.docx`.
 
-**Still manual:** The Undersigned, Shipped on S/S, Total Box Count, and Gross/Net weight. All of them are written into the exported COO. The affidavit's signing date is left blank to fill in when signing.
+**Still manual:** The Undersigned, Shipped on S/S, Total Box Count, and Gross/Net weight. All of them are written into the exported COO.
 
 ## Known limitations and work in progress
 
